@@ -1,0 +1,1764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>September Madness 2026 — The Bureaucracy Bracket</title>
+<meta name="description" content="Sixty-four U.S. government agencies enter a 64-seed tournament bracket. One emerges as the most bureaucratic institution in America.">
+
+<!-- Open Graph / LinkedIn / Facebook -->
+<!-- IMPORTANT: After you know your GitHub Pages URL, replace YOUR_USERNAME below with your actual GitHub username. -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://YOUR_USERNAME.github.io/bureaucracy-bracket/">
+<meta property="og:title" content="September Madness 2026 — The Bureaucracy Bracket">
+<meta property="og:description" content="Sixty-four U.S. government agencies enter a 64-seed tournament bracket. One emerges as the most bureaucratic institution in America.">
+<meta property="og:image" content="https://YOUR_USERNAME.github.io/bureaucracy-bracket/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="September Madness — The Bureaucracy Bracket 2026">
+<meta property="og:site_name" content="September Madness">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="September Madness 2026 — The Bureaucracy Bracket">
+<meta name="twitter:description" content="Sixty-four U.S. government agencies enter a 64-seed tournament bracket. One emerges as the most bureaucratic institution in America.">
+<meta name="twitter:image" content="https://YOUR_USERNAME.github.io/bureaucracy-bracket/og-image.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg-0: #050a17;
+    --bg-1: #0a1628;
+    --bg-2: #122039;
+    --bg-3: #1b2d4f;
+    --accent: #fbbf24;
+    --accent-dim: #d4a01c;
+    --accent-glow: rgba(251, 191, 36, 0.4);
+    --winner-bg: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+    --winner-text: #1b2d4f;
+    --text-0: #ffffff;
+    --text-1: #e2e8f0;
+    --text-2: #94a3b8;
+    --text-3: #64748b;
+    --border: rgba(148, 163, 184, 0.15);
+    --border-strong: rgba(148, 163, 184, 0.3);
+    --upset: #ef4444;
+    --upset-glow: rgba(239, 68, 68, 0.3);
+    --div-form1040: #3b82f6;
+    --div-triplicate: #10b981;
+    --div-manila: #a855f7;
+    --div-waiting: #f97316;
+    --champion: #fbbf24;
+  }
+  html, body {
+    background: radial-gradient(ellipse at center top, var(--bg-2) 0%, var(--bg-0) 100%);
+    background-attachment: fixed;
+    color: var(--text-1);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    min-height: 100vh;
+    overflow-x: auto;
+  }
+  header {
+    text-align: center;
+    padding: 36px 24px 20px;
+    position: relative;
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 50%; transform: translateX(-50%);
+    width: 200px; height: 3px;
+    background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  }
+  header h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 62px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    background: linear-gradient(180deg, var(--text-0) 0%, var(--accent) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+    line-height: 1;
+  }
+  header .subtitle {
+    font-size: 14px;
+    letter-spacing: 0.3em;
+    color: var(--text-2);
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  header .tagline {
+    margin-top: 14px;
+    font-size: 16px;
+    color: var(--text-1);
+    font-weight: 400;
+    font-style: italic;
+    max-width: 600px;
+    margin-left: auto; margin-right: auto;
+  }
+  .controls {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    padding: 16px 24px;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    background: linear-gradient(180deg, var(--bg-1) 0%, rgba(10, 22, 40, 0.92) 100%);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+    border-bottom: 1px solid var(--border);
+  }
+  .btn {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg-2);
+    color: var(--text-0);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-transform: uppercase;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .btn:hover {
+    background: var(--bg-3);
+    border-color: var(--accent);
+    transform: translateY(-1px);
+  }
+  .btn.primary {
+    background: var(--winner-bg);
+    color: var(--winner-text);
+    border-color: var(--accent);
+  }
+  .btn.primary:hover {
+    box-shadow: 0 6px 16px var(--accent-glow);
+    transform: translateY(-2px);
+  }
+  .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+  }
+  .round-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background: var(--bg-3);
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-1);
+    border: 1px solid var(--border-strong);
+  }
+  .zoom-controls {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    background: var(--bg-2);
+    border: 1px solid var(--border-strong);
+    border-radius: 8px;
+    padding: 3px;
+  }
+  .zoom-btn {
+    width: 30px;
+    height: 30px;
+    border: none;
+    background: transparent;
+    color: var(--text-0);
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 5px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s ease, color 0.15s ease;
+    line-height: 1;
+    padding: 0;
+  }
+  .zoom-btn:hover { background: var(--bg-3); color: var(--accent); }
+  .zoom-btn:active { background: var(--bg-1); }
+  .zoom-btn.zoom-fit { font-size: 14px; margin-left: 2px; border-left: 1px solid var(--border); border-radius: 0 5px 5px 0; }
+  .zoom-display {
+    min-width: 48px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-1);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.02em;
+    user-select: none;
+  }
+  .round-indicator .dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 8px var(--accent);
+  }
+  .legend {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 14px 24px 18px;
+    font-size: 12px;
+  }
+  .legend-item {
+    display: flex; align-items: center; gap: 6px;
+    color: var(--text-2);
+  }
+  .legend-swatch {
+    width: 12px; height: 12px;
+    border-radius: 3px;
+  }
+
+  /* BRACKET LAYOUT */
+  .bracket-outer {
+    overflow-x: auto;
+    width: 100%;
+    -webkit-overflow-scrolling: touch;
+  }
+  .bracket-wrapper {
+    padding: 20px 40px 60px;
+    min-width: 2400px;
+    width: max-content;
+    margin: 0 auto;
+    transition: zoom 0.2s ease;
+    transform-origin: top left;
+  }
+  .bracket {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 24px;
+    align-items: stretch;
+  }
+  .bracket-side {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+  .region {
+    position: relative;
+    padding: 20px 0;
+    border-radius: 14px;
+  }
+  .region-label {
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'Oswald', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    background: var(--bg-1);
+    padding: 4px 16px;
+    border: 1px solid var(--border-strong);
+    border-radius: 20px;
+    white-space: nowrap;
+    z-index: 2;
+  }
+  .region[data-div="form1040"] .region-label { color: var(--div-form1040); border-color: var(--div-form1040); }
+  .region[data-div="triplicate"] .region-label { color: var(--div-triplicate); border-color: var(--div-triplicate); }
+  .region[data-div="manila"] .region-label { color: var(--div-manila); border-color: var(--div-manila); }
+  .region[data-div="waiting"] .region-label { color: var(--div-waiting); border-color: var(--div-waiting); }
+  .region-rounds {
+    display: flex;
+    gap: 8px;
+  }
+  .bracket-side.right .region-rounds {
+    flex-direction: row-reverse;
+  }
+  .round-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    min-height: 480px;
+    flex: 1;
+    min-width: 190px;
+  }
+  .round-col[data-round="r32"] { min-width: 200px; }
+  .round-col[data-round="s16"] { min-width: 210px; }
+  .round-col[data-round="e8"] { min-width: 220px; }
+
+  /* MATCHUP CARDS */
+  .matchup {
+    background: var(--bg-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  }
+  .matchup:hover {
+    border-color: var(--border-strong);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  }
+  .matchup.highlighted {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px var(--accent-glow), 0 4px 16px var(--accent-glow);
+  }
+  .matchup.upset-alert {
+    border-color: var(--upset);
+  }
+  .matchup.path {
+    box-shadow: 0 0 0 2px var(--accent), 0 0 24px var(--accent-glow);
+    border-color: var(--accent);
+  }
+  .team-row {
+    display: flex;
+    align-items: center;
+    padding: 8px 10px;
+    gap: 10px;
+    position: relative;
+    min-height: 36px;
+    border-bottom: 1px solid var(--border);
+    transition: all 0.3s ease;
+  }
+  .team-row:last-child { border-bottom: none; }
+  .team-row.winner {
+    background: var(--winner-bg);
+    color: var(--winner-text);
+    font-weight: 600;
+  }
+  .team-row.winner .seed {
+    background: var(--winner-text);
+    color: var(--accent);
+  }
+  .team-row.loser {
+    opacity: 0.45;
+    text-decoration: line-through;
+    text-decoration-color: rgba(148, 163, 184, 0.5);
+    text-decoration-thickness: 1px;
+  }
+  .team-row.pending {
+    color: var(--text-3);
+    font-style: italic;
+  }
+  .seed {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 20px; height: 20px;
+    border-radius: 4px;
+    background: var(--bg-3);
+    color: var(--text-2);
+    font-size: 10px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .team-name {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.2;
+    flex: 1;
+    min-width: 0;
+  }
+  .team-name .short {
+    font-weight: 700;
+  }
+  .team-name .long {
+    display: block;
+    font-size: 10px;
+    color: var(--text-2);
+    margin-top: 1px;
+    font-weight: 400;
+  }
+  .team-row.winner .team-name .long {
+    color: rgba(27, 45, 79, 0.7);
+  }
+  .upset-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: var(--upset);
+    color: white;
+    font-size: 9px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 8px;
+    letter-spacing: 0.08em;
+    box-shadow: 0 2px 6px var(--upset-glow);
+    z-index: 3;
+  }
+
+  /* CENTER - FINAL FOUR */
+  .center-bracket {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 0 16px;
+    min-width: 280px;
+  }
+  .final-four-label {
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.24em;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+  .championship-slot {
+    background: linear-gradient(180deg, var(--bg-2) 0%, var(--bg-3) 100%);
+    border: 2px solid var(--accent-dim);
+    border-radius: 12px;
+    padding: 14px;
+    min-width: 260px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.5), 0 0 0 1px var(--accent-glow);
+    position: relative;
+  }
+  .championship-slot::before {
+    content: '★';
+    position: absolute;
+    top: -16px; left: 50%; transform: translateX(-50%);
+    color: var(--accent);
+    font-size: 24px;
+    background: var(--bg-1);
+    padding: 0 10px;
+  }
+  .championship-slot.revealed {
+    box-shadow: 0 6px 40px var(--accent-glow), 0 0 0 1px var(--accent);
+  }
+  .championship-slot .team-row {
+    padding: 10px 12px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+  }
+  .championship-slot .team-row:last-child { margin-bottom: 0; border-bottom: none; }
+  .championship-slot .team-row.winner {
+    border-radius: 6px;
+  }
+  .champion-trophy {
+    text-align: center;
+    opacity: 0;
+    pointer-events: none;
+    transform: scale(0.8);
+    transition: all 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+    min-height: 140px;
+  }
+  .champion-trophy.revealed {
+    opacity: 1;
+    transform: scale(1);
+  }
+  .champion-trophy .trophy-icon {
+    font-size: 64px;
+    margin-bottom: 8px;
+    filter: drop-shadow(0 4px 16px var(--accent-glow));
+    animation: trophy-pulse 2.5s ease-in-out infinite;
+  }
+  @keyframes trophy-pulse {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.03); }
+  }
+  .champion-name {
+    font-family: 'Oswald', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--accent);
+    text-transform: uppercase;
+    line-height: 1;
+  }
+  .champion-subtitle {
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    color: var(--text-2);
+    text-transform: uppercase;
+    margin-top: 6px;
+  }
+
+  /* SEMIFINAL MATCHUPS */
+  .semifinal-matchup {
+    min-width: 260px;
+  }
+
+  /* DETAIL PANEL */
+  .detail-panel {
+    position: fixed;
+    right: 0;
+    top: 0;
+    height: 100vh;
+    width: 420px;
+    background: linear-gradient(180deg, var(--bg-1) 0%, var(--bg-0) 100%);
+    border-left: 1px solid var(--border-strong);
+    box-shadow: -12px 0 40px rgba(0,0,0,0.6);
+    transform: translateX(100%);
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 200;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+  }
+  .detail-panel.open {
+    transform: translateX(0);
+  }
+  .detail-panel-header {
+    padding: 20px 24px 16px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    background: inherit;
+    z-index: 2;
+  }
+  .detail-panel-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .close-btn {
+    background: none;
+    border: none;
+    color: var(--text-2);
+    font-size: 24px;
+    cursor: pointer;
+    line-height: 1;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+  }
+  .close-btn:hover { color: var(--text-0); background: var(--bg-2); }
+  .detail-panel-content {
+    padding: 20px 24px 40px;
+  }
+  .detail-section {
+    margin-bottom: 24px;
+  }
+  .detail-section h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-2);
+    margin-bottom: 8px;
+  }
+  .detail-section p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text-1);
+  }
+  .matchup-detail-teams {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .matchup-detail-team {
+    flex: 1;
+    padding: 14px;
+    background: var(--bg-2);
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    text-align: center;
+    position: relative;
+  }
+  .matchup-detail-team.winner {
+    background: var(--winner-bg);
+    color: var(--winner-text);
+    border-color: var(--accent);
+  }
+  .matchup-detail-team.winner::before {
+    content: 'WINNER';
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--winner-text);
+    color: var(--accent);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 10px;
+    letter-spacing: 0.1em;
+  }
+  .matchup-detail-team .seed {
+    font-size: 11px;
+    opacity: 0.8;
+    margin-bottom: 2px;
+    display: block;
+    background: transparent;
+  }
+  .matchup-detail-team .name {
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 1.3;
+  }
+  .vs-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text-2);
+    letter-spacing: 0.08em;
+  }
+  .reason-box {
+    padding: 18px;
+    background: linear-gradient(135deg, rgba(251, 191, 36, 0.08) 0%, rgba(251, 191, 36, 0.02) 100%);
+    border: 1px solid var(--accent-dim);
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.65;
+    color: var(--text-1);
+  }
+  .reason-box::before {
+    content: '"';
+    display: block;
+    font-family: 'Oswald', sans-serif;
+    font-size: 48px;
+    line-height: 0.3;
+    color: var(--accent);
+    margin-bottom: 12px;
+  }
+
+  /* STATS PANEL */
+  .stats-bar {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    padding: 12px 24px;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    background: rgba(10, 22, 40, 0.6);
+    flex-wrap: wrap;
+  }
+  .stat {
+    text-align: center;
+  }
+  .stat-value {
+    font-family: 'Oswald', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1;
+  }
+  .stat-label {
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--text-2);
+    margin-top: 4px;
+  }
+
+  /* Keyframe for reveal */
+  @keyframes reveal-winner {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.04); box-shadow: 0 0 24px var(--accent-glow); }
+    100% { transform: scale(1); }
+  }
+  .matchup.just-revealed {
+    animation: reveal-winner 0.6s ease-out;
+  }
+
+  /* CHAMPION BANNER OVERLAY */
+  .champion-overlay {
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(ellipse at center, rgba(251, 191, 36, 0.25) 0%, rgba(5, 10, 23, 0.95) 70%);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 300;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+  }
+  .champion-overlay.active {
+    display: flex;
+    opacity: 1;
+  }
+  .champion-overlay-content {
+    text-align: center;
+    transform: scale(0.8);
+    transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .champion-overlay.active .champion-overlay-content {
+    transform: scale(1);
+  }
+  .champion-overlay-trophy {
+    font-size: 140px;
+    filter: drop-shadow(0 8px 40px var(--accent));
+    animation: trophy-pulse 2s ease-in-out infinite;
+    margin-bottom: 16px;
+  }
+  .champion-overlay h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 18px;
+    letter-spacing: 0.4em;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .champion-overlay .winner-name {
+    font-family: 'Oswald', sans-serif;
+    font-size: 56px;
+    font-weight: 700;
+    color: var(--text-0);
+    line-height: 1;
+    margin-bottom: 4px;
+    text-transform: uppercase;
+  }
+  .champion-overlay .winner-full {
+    font-size: 16px;
+    color: var(--text-2);
+    letter-spacing: 0.08em;
+    margin-bottom: 24px;
+  }
+  .champion-overlay button {
+    margin-top: 16px;
+  }
+  .confetti {
+    position: absolute;
+    width: 10px;
+    height: 14px;
+    pointer-events: none;
+    animation: fall linear forwards;
+  }
+  @keyframes fall {
+    0% { transform: translateY(-100vh) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+  }
+
+  /* Scroll indicator */
+  .scroll-hint {
+    position: fixed;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(27, 45, 79, 0.9);
+    backdrop-filter: blur(10px);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-2);
+    border: 1px solid var(--border);
+    z-index: 50;
+    display: none;
+  }
+  .scroll-hint.visible { display: block; }
+
+  @media (max-width: 1200px) {
+    header h1 { font-size: 44px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>September Madness</h1>
+  <div class="subtitle">The Bureaucracy Bracket · 2026</div>
+  <p class="tagline">Sixty-four government agencies enter. One emerges as the most bureaucratic institution in America.</p>
+</header>
+
+<div class="controls">
+  <button class="btn primary" id="play-btn">▶ Play Tournament</button>
+  <button class="btn" id="reveal-all-btn">Reveal All</button>
+  <button class="btn" id="champion-path-btn">Champion's Path</button>
+  <button class="btn" id="reset-btn">Reset</button>
+  <div class="zoom-controls">
+    <button class="zoom-btn" id="zoom-out" title="Zoom out">−</button>
+    <div class="zoom-display" id="zoom-display">100%</div>
+    <button class="zoom-btn" id="zoom-in" title="Zoom in">+</button>
+    <button class="zoom-btn zoom-fit" id="zoom-fit" title="Fit to screen">⤢</button>
+  </div>
+  <div class="round-indicator"><span class="dot"></span><span id="round-label">Round of 64 · Seedings</span></div>
+</div>
+
+<div class="legend">
+  <div class="legend-item"><span class="legend-swatch" style="background: var(--div-form1040)"></span>Form 1040 Division</div>
+  <div class="legend-item"><span class="legend-swatch" style="background: var(--div-triplicate)"></span>Triplicate Division</div>
+  <div class="legend-item"><span class="legend-swatch" style="background: var(--div-manila)"></span>Manila Folder Division</div>
+  <div class="legend-item"><span class="legend-swatch" style="background: var(--div-waiting)"></span>Waiting Room Division</div>
+  <div class="legend-item" style="margin-left: 16px; color: var(--text-2);">Click any team or matchup for details</div>
+</div>
+
+<div class="stats-bar">
+  <div class="stat"><div class="stat-value" id="stat-games">0</div><div class="stat-label">Games Decided</div></div>
+  <div class="stat"><div class="stat-value" id="stat-upsets">0</div><div class="stat-label">Upsets</div></div>
+  <div class="stat"><div class="stat-value" id="stat-round">R64</div><div class="stat-label">Current Round</div></div>
+  <div class="stat"><div class="stat-value">64</div><div class="stat-label">Total Agencies</div></div>
+</div>
+
+<div class="bracket-outer" id="bracket-outer">
+<div class="bracket-wrapper" id="bracket-wrapper">
+  <div class="bracket">
+    <div class="bracket-side left">
+      <div class="region" data-div="form1040">
+        <div class="region-label">Form 1040 Division</div>
+        <div class="region-rounds" data-region="form1040"></div>
+      </div>
+      <div class="region" data-div="manila">
+        <div class="region-label">Manila Folder Division</div>
+        <div class="region-rounds" data-region="manila"></div>
+      </div>
+    </div>
+
+    <div class="center-bracket">
+      <div class="final-four-label">Final Four</div>
+      <div id="semifinal-1" class="semifinal-matchup"></div>
+      <div class="championship-slot" id="championship">
+        <div style="text-align:center; font-family:'Oswald',sans-serif; letter-spacing:0.2em; font-size:11px; color:var(--accent); margin-bottom:10px;">CHAMPIONSHIP</div>
+      </div>
+      <div class="champion-trophy" id="champion-trophy">
+        <div class="trophy-icon">🏆</div>
+        <div class="champion-name" id="champion-name"></div>
+        <div class="champion-subtitle">National Champion</div>
+      </div>
+      <div id="semifinal-2" class="semifinal-matchup"></div>
+    </div>
+
+    <div class="bracket-side right">
+      <div class="region" data-div="triplicate">
+        <div class="region-label">Triplicate Division</div>
+        <div class="region-rounds" data-region="triplicate"></div>
+      </div>
+      <div class="region" data-div="waiting">
+        <div class="region-label">Waiting Room Division</div>
+        <div class="region-rounds" data-region="waiting"></div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="detail-panel" id="detail-panel">
+  <div class="detail-panel-header">
+    <div class="detail-panel-title" id="detail-title">Details</div>
+    <button class="close-btn" id="close-detail">×</button>
+  </div>
+  <div class="detail-panel-content" id="detail-content"></div>
+</div>
+
+<div class="champion-overlay" id="champion-overlay">
+  <div class="champion-overlay-content">
+    <div class="champion-overlay-trophy">🏆</div>
+    <h2>National Champion</h2>
+    <div class="winner-name" id="overlay-winner-short">IRS</div>
+    <div class="winner-full" id="overlay-winner-full">Internal Revenue Service</div>
+    <button class="btn primary" id="close-overlay-btn">View Final Bracket</button>
+  </div>
+</div>
+
+<div class="scroll-hint" id="scroll-hint">← Scroll to see full bracket →</div>
+
+<script>
+// ============================================================
+// TEAM DATA
+// ============================================================
+const TEAMS = {
+  // Form 1040 Division
+  irs:    { div: 'form1040', seed: 1,  short: 'IRS',                 name: 'Internal Revenue Service',
+            play: "Sends you a CP2000 notice saying you owe money, but won't tell you what for — you must reconstruct the discrepancy yourself. The U.S. tax code and regulations exceed 74,000 pages, each citing other pages.",
+            tell: "Form 8275 exists solely to disclose a position you took on another form, which itself may then be audited." },
+  ssa:    { div: 'form1040', seed: 2,  short: 'SSA',                 name: 'Social Security Administration',
+            play: "Denies your initial disability claim (as ~65% are), approves it on appeal 18 months later, then awards back pay in a lump sum that bumps you into a higher tax bracket.",
+            tell: "Annual statement shows what you're owed, but the payment and earnings databases don't always reconcile." },
+  va:     { div: 'form1040', seed: 3,  short: 'VA',                  name: 'Department of Veterans Affairs',
+            play: "Fax machines remain primary intake for medical records in 2026. The backlog became so infamous that a new office was created to reduce it — which then generated its own backlog.",
+            tell: "'Fully Developed Claim' is a technical term that means 'not actually fully developed.'" },
+  cms:    { div: 'form1040', seed: 4,  short: 'CMS',                 name: 'Centers for Medicare & Medicaid Services',
+            play: "The Medicare Claims Processing Manual spans 39 chapters and 12,000+ pages. A hospital can legitimately bill the same procedure three different ways depending on which department the patient entered through.",
+            tell: "Publishes a 'Correct Coding Initiative Edits' document with 200,000 edits." },
+  fda:    { div: 'form1040', seed: 5,  short: 'FDA',                 name: 'Food and Drug Administration',
+            play: "A typical New Drug Application exceeds 100,000 pages. Has been reviewing certain sunscreen active ingredients since 1978 without final decision.",
+            tell: "The word 'healthy' is regulated. The word 'wholesome' is not." },
+  epa:    { div: 'form1040', seed: 6,  short: 'EPA',                 name: 'Environmental Protection Agency',
+            play: "Environmental Impact Statements routinely exceed 5,000 pages. A wind-farm approval near a known bat habitat can take seven years for 'shadow flicker' concerns.",
+            tell: "The NEPA process is sometimes longer than the life of the project it evaluates." },
+  hud:    { div: 'form1040', seed: 7,  short: 'HUD',                 name: 'Housing and Urban Development',
+            play: "Section 8 voucher paperwork requires HAP contracts, Tenancy Addenda, and HQS inspection forms — each mailed between three parties often sitting in the same room.",
+            tell: "Form HUD-9886 asks you to consent to release information you have already released." },
+  usps:   { div: 'form1040', seed: 8,  short: 'USPS',                name: 'U.S. Postal Service',
+            play: "Can lose a package tracked to your ZIP code, then notify you via a paper slip mailed to a different address. Employs more people than Target, UPS, and FedEx combined.",
+            tell: "A 2006 law requires pre-funding 75 years of retiree health benefits." },
+  osha:   { div: 'form1040', seed: 9,  short: 'OSHA',                name: 'Occupational Safety and Health Administration',
+            play: "Requires Form 300A to be posted conspicuously, even at worksites where no employee physically goes. Has distinguished a 'ladder' from a 'stepladder' with legal consequences.",
+            tell: "The poster about posters has its own required posting location." },
+  sec:    { div: 'form1040', seed: 10, short: 'SEC',                 name: 'Securities and Exchange Commission',
+            play: "EDGAR filings use a markup language predating XML. A 10-K can run 300+ pages, each paragraph ending '...but there is no assurance.' Has penalized companies for emoji usage.",
+            tell: "Interpretive guidance often takes the form of speeches SEC staff gave in the 1990s." },
+  usda:   { div: 'form1040', seed: 11, short: 'USDA',                name: 'U.S. Department of Agriculture',
+            play: "Grades beef, defines 'organic,' and regulates catfish (but only catfish — tilapia is FDA's problem). Runs the National Agricultural Statistics Service, which counts honeybees.",
+            tell: "An 'egg' under USDA is not always the same 'egg' under FDA." },
+  doed:   { div: 'form1040', seed: 12, short: 'ED',                  name: 'Department of Education',
+            play: "17 million students annually complete the 108-question FAFSA, whose aid calculations no two counselors interpret identically. Loan servicing split across four vendors who cannot see each other's records.",
+            tell: "The 2024 'simplified' FAFSA relaunch crashed for months and delayed aid letters." },
+  fcc:    { div: 'form1040', seed: 13, short: 'FCC',                 name: 'Federal Communications Commission',
+            play: "Regulates whether you can say specific four-letter words between 6 AM and 10 PM. Form 605 is 33 pages, with six schedule attachments. Pirate radio fines reach $2 million.",
+            tell: "Rulemaking comments can accept filings for years; most are bot-generated." },
+  ftc:    { div: 'form1040', seed: 14, short: 'FTC',                 name: 'Federal Trade Commission',
+            play: "Merger review opens with a 30-day HSR filing clock. A 'Second Request' has no clock and can demand 5+ million documents. A $50M deal can generate $50M in legal fees.",
+            tell: "The phrase 'substantially complete' has spawned its own case law." },
+  nlrb:   { div: 'form1040', seed: 15, short: 'NLRB',                name: 'National Labor Relations Board',
+            play: "Administrative Law Judges preside over hearings applying 1937 precedent, then await Board decisions that take 3-4 years. Every administration flips the operative rules.",
+            tell: "Cases decided today under standards that may not exist next January." },
+  blm:    { div: 'form1040', seed: 16, short: 'BLM',                 name: 'Bureau of Land Management',
+            play: "Manages 245 million acres via 'Animal Unit Months.' Grazing 100 cows requires an application, Environmental Assessment, per-AUM fee, and range-improvement cooperative agreement.",
+            tell: "The BLM and Forest Service manage adjacent lands under different rules with overlapping enforcement." },
+
+  // Triplicate Division
+  uscis:  { div: 'triplicate', seed: 1,  short: 'USCIS',              name: 'U.S. Citizenship and Immigration Services',
+            play: "Form I-485 is 20 pages, supported by G-325A/I-130, sealed medical exam I-693, biometrics, translated birth certificates, and Affidavit of Support I-864. Issues RFEs asking for evidence you already submitted, in a different format.",
+            tell: "Case status can sit on 'Case Was Received' for 24 months." },
+  dod:    { div: 'triplicate', seed: 2,  short: 'DoD',                name: 'Department of Defense (Pentagon)',
+            play: "17.5 miles of corridors. The famous $600 hammer is urban legend; the real record is a $1,280 coffee pot. Form DD-1423 specifies which Contract Data Requirements Lists must be submitted.",
+            tell: "A PowerPoint deck is often the primary medium of decision-making." },
+  tsa:    { div: 'triplicate', seed: 3,  short: 'TSA',                name: 'Transportation Security Administration',
+            play: "Prohibited-items list varies by airport and changes seasonally. 3-1-1 liquids, shoes off (unless PreCheck), laptops out (unless newer). Has never publicly cited a caught terrorist since 2001.",
+            tell: "The PreCheck line sometimes has a longer wait than the regular line." },
+  dhs:    { div: 'triplicate', seed: 4,  short: 'DHS HQ',             name: 'Department of Homeland Security HQ',
+            play: "Created to consolidate 22 agencies into one coherent body. Now has 22 agencies plus DHS HQ on top of them. Operates seven separate offices with the word 'Policy' in their names.",
+            tell: "DHS reorganizations have themselves been reorganized." },
+  cbp:    { div: 'triplicate', seed: 5,  short: 'CBP',                name: 'Customs and Border Protection',
+            play: "Upon re-entry, Form 6059B declares food, plants, and cash over $10,000. The officer may ignore it — or send you to secondary inspection indefinitely at their discretion.",
+            tell: "Global Entry interviews now booked 18+ months out in major cities." },
+  fema:   { div: 'triplicate', seed: 6,  short: 'FEMA',               name: 'Federal Emergency Management Agency',
+            play: "Disaster assistance requires you to first be denied by your insurance, then apply via DisasterAssistance.gov using a PIN mailed to an address that may have been destroyed.",
+            tell: "Individual Assistance and Public Assistance are different programs with different deadlines." },
+  opm:    { div: 'triplicate', seed: 7,  short: 'OPM',                name: 'Office of Personnel Management',
+            play: "Administers SF-86, the 136-page security clearance questionnaire listing every foreign contact and every address for the past ten years. Lost the entire SF-86 database to a 2015 cyberattack.",
+            tell: "Federal retirement paperwork is still processed partly by hand in a limestone mine in Pennsylvania." },
+  atf:    { div: 'triplicate', seed: 8,  short: 'ATF',                name: 'Bureau of Alcohol, Tobacco, Firearms and Explosives',
+            play: "Form 4473 must be completed in ink, no corrections. A Form 1 for a suppressor requires a $200 tax stamp and 12+ month wait. Treats stabilizing braces as rifles, except when it doesn't.",
+            tell: "Rules about what constitutes a 'rifle' have reversed themselves three times in a decade." },
+  fbi:    { div: 'triplicate', seed: 9,  short: 'FBI',                name: 'Federal Bureau of Investigation',
+            play: "FOIA requests are acknowledged, routed, and assigned a 5-7 year response estimate. NICS background checks must return in 3 business days — but 'delayed denials' sometimes arrive a year later.",
+            tell: "Files from the 1960s are still being declassified in the 2020s." },
+  nrc:    { div: 'triplicate', seed: 10, short: 'NRC',                name: 'Nuclear Regulatory Commission',
+            play: "A new reactor license takes 10-15 years. The NUREG technical report series exceeds 2,000 numbered documents. Approved one new commercial reactor site for construction since 1977.",
+            tell: "Small Modular Reactor certification has been 'imminent' for 12 years." },
+  gsa:    { div: 'triplicate', seed: 11, short: 'GSA',                name: 'General Services Administration',
+            play: "Procures everything from paperclips to aircraft carriers via Schedule contracts. On GSA Advantage, a standard pen costs more than retail — vendor-compliance paperwork is baked into the price.",
+            tell: "A GSA office lease takes longer to negotiate than most private-sector deals." },
+  dea:    { div: 'triplicate', seed: 12, short: 'DEA',                name: 'Drug Enforcement Administration',
+            play: "Substance scheduling requires HHS concurrence and takes years. Physicians must obtain a separate DEA number per state. Rescheduled cannabis in 2024 after 54 years of 'reviewing' the evidence.",
+            tell: "A DEA registration renewal can be delayed 'pending review' without explanation." },
+  amtrak: { div: 'triplicate', seed: 13, short: 'Amtrak',             name: 'Amtrak',
+            play: "Fare rules in a 400+ page tariff. A Chicago-to-New Orleans train may run hours late yielding to freight traffic on tracks it does not own but has priority on. The Sunset Limited's bathroom may or may not work.",
+            tell: "'On time' is defined as 'within 10-30 minutes of scheduled,' depending on route." },
+  dla:    { div: 'triplicate', seed: 14, short: 'DLA',                name: 'Defense Logistics Agency',
+            play: "Manages 5 million+ line items. A specialty screw has a National Stock Number, Federal Supply Class, CAGE code, and mandatory reorder point. A $47 box of screws carries a $380 processing fee.",
+            tell: "The supply catalog contains parts for weapons retired during the Nixon administration." },
+  cg:     { div: 'triplicate', seed: 15, short: 'Coast Guard',        name: 'U.S. Coast Guard',
+            play: "Licenses commercial mariners through the National Maritime Center. Form CG-719B requires a medical certificate, drug test, and TWIC card — each from a different office.",
+            tell: "Mariner license renewals can involve re-taking exams you passed 20 years ago." },
+  sss:    { div: 'triplicate', seed: 16, short: 'SSS',                name: 'Selective Service System',
+            play: "Exists solely to maintain a registry for a draft that has not occurred since 1973. Failure to register can disqualify you from federal student aid — the primary product is a checkbox.",
+            tell: "Has a 119-person staff and a budget line item every single year." },
+
+  // Manila Folder Division
+  cadmv:  { div: 'manila', seed: 1,  short: 'CA DMV',              name: 'California Department of Motor Vehicles',
+            play: "Requires in-person visit every fifth renewal, by appointment — released weekly, fill within minutes. REAL ID still demands two proofs of residency plus SSN card in a specific combination.",
+            tell: "The Hollywood field office walk-in line can exceed 4 hours on a Tuesday morning." },
+  edd:    { div: 'manila', seed: 2,  short: 'CA EDD',              name: 'California Employment Development Department',
+            play: "During the pandemic, paid an estimated $20B+ in fraudulent claims — including to incarcerated individuals and overseas rings — while legitimate claimants waited 8+ months. Call center had sub-1% answer rate.",
+            tell: "Still runs on a 1980s COBOL system. Every modernization has been canceled mid-project." },
+  njmvc:  { div: 'manila', seed: 3,  short: 'NJ MVC',              name: 'New Jersey Motor Vehicle Commission',
+            play: "Renewals require in-person visits with specific document combinations that vary by clerk. Appointments sometimes require refreshing the site at 6 AM for weeks. Still issues paper titles as official records.",
+            tell: "Categories of visit exist where you can be told to come back tomorrow for a different category." },
+  ftb:    { div: 'manila', seed: 4,  short: 'CA FTB',              name: 'California Franchise Tax Board',
+            play: "If you earned $1 in California, spent one night, or received a CA-sourced royalty, they will find you. Pursues former residents for years, demanding utility bills, gym memberships, and dental records as proof.",
+            tell: "'Change of Residency' audits can take three years and demand you document where you slept each night." },
+  nydmv:  { div: 'manila', seed: 5,  short: 'NY DMV',              name: 'New York State Department of Motor Vehicles',
+            play: "Road-test appointments booked 6+ months out. Requires original documents (no copies) and will reject a birth certificate titled 'Certificate of Live Birth.' Has rejected U.S. passports as insufficient ID.",
+            tell: "The 6-point ID system has point values that some offices interpret differently." },
+  coastal:{ div: 'manila', seed: 6,  short: 'CA Coastal',          name: 'California Coastal Commission',
+            play: "Can veto any structure within the coastal zone regardless of city, county, and state approvals. Has ordered single-family homes demolished for being the wrong shade of beige.",
+            tell: "The coastal zone extends up to five miles inland in places." },
+  palcb:  { div: 'manila', seed: 7,  short: 'PA LCB',              name: 'Pennsylvania Liquor Control Board',
+            play: "One of two state-monopoly liquor systems. A six-pack at a beer distributor, an individual beer at a bar, and wine only at a state store — never all three in the same place.",
+            tell: "Special-order wines can take months and may arrive at a store across the state." },
+  carb:   { div: 'manila', seed: 8,  short: 'CARB',                name: 'California Air Resources Board',
+            play: "Requires emissions labels on everything from lawnmowers to shipping cranes. A small-volume automaker's CA certification runs 400+ pages and may take 18 months. Gas cans must use famously dysfunctional spill-proof nozzles.",
+            tell: "CARB-compliant gas cans are a genre of YouTube complaint video." },
+  nytax:  { div: 'manila', seed: 9,  short: 'NY Tax',              name: 'New York State Department of Taxation and Finance',
+            play: "Audits remote workers for 'convenience of the employer' sourcing. Asserts NY income tax on any workday your NY-based employer considers a NY workday — even if you live in Florida.",
+            tell: "An out-of-state remote worker can owe NY tax on days they never set foot in New York." },
+  txdps:  { div: 'manila', seed: 10, short: 'TX DPS',              name: 'Texas Department of Public Safety',
+            play: "Major-city license centers routinely exceed 4-hour waits, with no appointments available within 90 days. Mandatory in-person renewal every 16 years. REAL ID rejects birth certificates with faded seals.",
+            tell: "Texas is the only state where 'the line' is sometimes also the parking lot." },
+  ilsos:  { div: 'manila', seed: 11, short: 'IL SOS',              name: 'Illinois Secretary of State — Vehicle Services',
+            play: "Vehicle titles are still paper, occasionally mailed to an address from a prior owner. Plate stickers purchased online sometimes arrive after expiration, requiring a temporary sticker obtained in person.",
+            tell: "A title transfer can stall because of a typo made by a clerk in 2009." },
+  marmv:  { div: 'manila', seed: 12, short: 'MA RMV',              name: 'Massachusetts Registry of Motor Vehicles',
+            play: "A single registration renewal can require visits to two different locations. 'Not-to-Exceed' appointments expire if you arrive more than 10 minutes early.",
+            tell: "Your renewal reminder may direct you to a service center that has since closed." },
+  cpuc:   { div: 'manila', seed: 13, short: 'CPUC',                name: 'California Public Utilities Commission',
+            play: "Regulates utilities, telecom, rideshare, transportation, and movers via 10,000+ active Decisions. A single rate case can generate 20,000+ pages with 50+ intervenor parties.",
+            tell: "The PG&E rate case cycle is so complex it is itself adjudicated." },
+  fldbpr: { div: 'manila', seed: 14, short: 'FL DBPR',             name: 'Florida Department of Business and Professional Regulation',
+            play: "Licenses 1.6 million professionals from barbers to auctioneers. The online portal has been in 'beta' since 2017. Renewal notices mail to the address on file, which may be 10 years stale.",
+            tell: "A real estate license lapse can require retaking the entire exam — even when caused by misdirected mail." },
+  nysla:  { div: 'manila', seed: 15, short: 'NY SLA',              name: 'New York State Liquor Authority',
+            play: "A restaurant seeking a liquor license posts 30-day public notice, submits architectural drawings, passes community board review, and waits an average of 26 weeks. 'No alcohol visible from the street' can disqualify after build-out.",
+            tell: "Method-of-operation changes require a new application even if nothing has physically changed." },
+  cabrb:  { div: 'manila', seed: 16, short: 'CA Cosmetology',      name: 'California Board of Barbering and Cosmetology',
+            play: "Required 1,600 hours of training to braid hair until a 2018 lawsuit. Still requires 1,000+ hours for a manicurist license. Written exams historically available in English or Vietnamese only.",
+            tell: "A CA cosmetology license does not transfer to most other states without additional hours." },
+
+  // Waiting Room Division
+  nycdob: { div: 'waiting', seed: 1,  short: 'NYC DOB',            name: 'NYC Department of Buildings',
+            play: "Average residential alteration permit takes 8+ months, reviewed by Plumbing, Electrical, Elevator, Structural, Zoning, and Façade units. Filing requires hiring a licensed 'expediter' — a profession invented to navigate the DOB.",
+            tell: "A stop-work order from one unit can be issued while another is actively approving the same work." },
+  sfdbi:  { div: 'waiting', seed: 2,  short: 'SF DBI',             name: 'SF Department of Building Inspection',
+            play: "Has issued permits dated 1998 still 'in active review.' A kitchen remodel requires Planning, then DBI, then Fire, then back to DBI. The average ADU permit takes 627 days.",
+            tell: "Discretionary review can be triggered by a single neighbor's objection to a window frame color." },
+  ladwp:  { div: 'waiting', seed: 3,  short: 'LADWP',              name: 'Los Angeles Department of Water and Power',
+            play: "Responds to new service requests with a letter asking you to call a number, which directs you to an online portal, which requires you to submit the letter you received.",
+            tell: "Customer disputes route through a call center and a written appeals process that may contradict each other." },
+  cook:   { div: 'waiting', seed: 4,  short: 'Cook Assessor',      name: "Cook County Assessor's Office",
+            play: "Property tax assessments are appealed through three separate bodies: Assessor, Board of Review, Property Tax Appeal Board. Appeals take 18-36 months and are sometimes resolved years after the tax year.",
+            tell: "Triennial reassessment creates cyclic workload spikes the agency has never caught up from." },
+  wmata:  { div: 'waiting', seed: 5,  short: 'WMATA',              name: 'Washington Metropolitan Area Transit Authority',
+            play: "A transit authority jointly governed by DC, Maryland, Virginia, and the federal government. Any rule change requires consensus among four jurisdictions with different priorities. SmarTrip refunds processed in person at one DC office.",
+            tell: "Metro fare rules change at the jurisdictional boundary mid-ride." },
+  tlc:    { div: 'waiting', seed: 6,  short: 'NYC TLC',            name: 'NYC Taxi and Limousine Commission',
+            play: "The medallion system, once $1M+ per medallion, now regulates taxis and rideshare with overlapping inconsistent rules. TLC driver licensing requires a 24-hour course at LaGuardia Community College plus defensive driving, wheelchair training, biometrics, and a drug test.",
+            tell: "Enforcement happens at the OATH tribunal where adjournments are measured in months." },
+  noswb:  { div: 'waiting', seed: 7,  short: 'NO Sewerage',        name: 'New Orleans Sewerage and Water Board',
+            play: "Bills residents on 'average usage' because meters are unreliable. The drainage pumps preventing floods run on a proprietary 25 Hz electrical system requiring custom parts. The Board's own headquarters has flooded.",
+            tell: "A $9 water bill can become $900 after a 'reconciliation adjustment' from three years prior." },
+  austin: { div: 'waiting', seed: 8,  short: 'Austin DSD',         name: 'Austin Development Services Department',
+            play: "Site plan review has averaged 18+ months in the 2020s. Permit software ('AMANDA') is notorious for losing applications mid-review. A duplex in certain neighborhoods requires 12 separate reviews.",
+            tell: "Customers sometimes print and hand-carry their own applications between reviewers." },
+  honolulu:{ div: 'waiting', seed: 9,  short: 'Honolulu Planning',  name: 'Honolulu Department of Planning and Permitting',
+            play: "Average residential permit runs 12-18 months, in a state where construction costs double the national average. Applications are regularly lost during physical moves between offices.",
+            tell: "Some older permits exist only as a paper copy in an envelope labeled with a case number." },
+  chicago:{ div: 'waiting', seed: 10, short: 'Chicago S&S',        name: 'Chicago Department of Streets and Sanitation',
+            play: "Garbage collection is ward-by-ward with alderman-directed reroutings. Trees are Forestry. Potholes are Streets. Graffiti is Streets & San. Graffiti on a Park District fence is someone else entirely.",
+            tell: "A single city block can fall under four different jurisdictional responsibilities depending on the surface." },
+  philly: { div: 'waiting', seed: 11, short: 'Philly L&I',         name: 'Philadelphia Department of Licenses and Inspections',
+            play: "Business activity requires a Business Privilege License, Commercial Activity License, and — if relevant — a Food Establishment License, each obtained separately. The 2013 Salvation Army collapse killed 7 after L&I issued permits for demolition work that was itself illegal.",
+            tell: "A single cheesesteak cart requires coordinating licenses from three separate bureaus." },
+  seattle:{ div: 'waiting', seed: 12, short: 'Seattle SDCI',       name: 'Seattle Department of Construction and Inspections',
+            play: "A single-family home permit averages 8-10 months, reviewed by SDCI, Seattle Public Utilities, Seattle Fire, and (for most parcels) Seattle City Light. A 6-inch-diameter tree can block a project via the Tree Protection Code.",
+            tell: "The Design Review Board can require a project to return for additional meetings indefinitely." },
+  miami:  { div: 'waiting', seed: 13, short: 'Miami-Dade',         name: 'Miami-Dade County Building Department',
+            play: "Post-Surfside condo recertification requirements have created a multi-year inspection backlog. Permits denied for 'minor corrections' are returned to the start of the queue.",
+            tell: "Hurricane impact window requirements can be interpreted differently by different plan reviewers on consecutive days." },
+  detroit:{ div: 'waiting', seed: 14, short: 'Detroit Water',      name: 'Detroit Water and Sewerage Department',
+            play: "Billing disputes can result in water shutoffs even when billing is wrong. The 2016 transition from DWSD to GLWA created years of reconciliation issues inherited by customers.",
+            tell: "A water bill can be 'in dispute' for 18 months while still accruing shutoff notices." },
+  boston: { div: 'waiting', seed: 15, short: 'Boston Licensing',   name: 'Boston Licensing Board',
+            play: "Liquor license caps have inflated secondary market prices to $450K+. Any ownership change requires board approval; hearings follow Robert's Rules of Order with strict parliamentary procedure.",
+            tell: "A license transfer can be delayed because a board member's term expired mid-vote." },
+  hoa:    { div: 'waiting', seed: 16, short: 'Generic HOA',        name: 'The Generic Suburban Homeowners Association',
+            play: "Requires Architectural Review Committee applications for any change 'visible from the street' — including paint colors, mailbox styles, and holiday decorations lasting over 30 days. Penalties accrue daily. Board meetings Tuesday evenings at 7 PM in someone's living room.",
+            tell: "The CC&Rs reference a 'Declaration of Amendment' from 1987 that no one can locate." },
+};
+
+// ============================================================
+// MATCHUP DATA (63 games)
+// ============================================================
+// Each matchup: { t1, t2, w (winner id), r (reason), upset: bool }
+const BRACKET = {
+  r64: {
+    form1040: [
+      { t1:'irs', t2:'blm', w:'irs', r:"BLM's grazing permits are 40 pages. The IRS has 40-page forms that explain how to file other forms. No contest." },
+      { t1:'usps', t2:'osha', w:'usps', r:"USPS wins by delivering OSHA's citation to the wrong address. By the time it's forwarded, the statute of limitations has run." },
+      { t1:'fda', t2:'doed', w:'fda', r:"FAFSA confuses 17 million students per year but resolves within months. The FDA has been confusing itself about sunscreen ingredients since the Carter administration." },
+      { t1:'cms', t2:'fcc', w:'cms', r:"FCC's Form 605 is 33 pages. CMS's reply letter explaining why your CMS form was rejected is 33 pages." },
+      { t1:'epa', t2:'usda', w:'epa', r:"EPA can block the wind farm. USDA just counts the honeybees that would have died from it. Upstream authority wins." },
+      { t1:'va', t2:'ftc', w:'va', r:"FTC makes companies wait two years for a merger. VA makes veterans wait two decades for a knee MRI. Human-stakes advantage." },
+      { t1:'hud', t2:'sec', w:'hud', r:"SEC filings are read by Wall Street lawyers who enjoy them. HUD forms are suffered by people with no money and no lawyers." },
+      { t1:'ssa', t2:'nlrb', w:'ssa', r:"NLRB flips its own precedent every four years, which is a form of surrender. SSA has been stably, reliably wrong since 1935." }
+    ],
+    triplicate: [
+      { t1:'uscis', t2:'sss', w:'uscis', r:"Selective Service exists for a draft that has not occurred in 50 years. USCIS's naturalization interview asks applicants to name every foreign national they've had 'continuing contact with.' One is hypothetical; the other is Tuesday." },
+      { t1:'atf', t2:'fbi', w:'fbi', r:"Upset. ATF's Form 4473 is 10 pages. The FBI's FOIA backlog is 7 years. Volume beats form count.", upset:true },
+      { t1:'cbp', t2:'dea', w:'cbp', r:"DEA takes years to reschedule a substance. CBP can hold you in secondary inspection as long as it feels like and call it discretion. Unreviewable authority wins." },
+      { t1:'dhs', t2:'amtrak', w:'amtrak', r:"MAJOR UPSET. DHS HQ is seven separate 'Policy' offices plus a nameplate. Amtrak is an actual train — several of them, running mostly. You can't be beaten by something that isn't physically there.", upset:true },
+      { t1:'fema', t2:'gsa', w:'fema', r:"GSA sells $12 pens. FEMA sells flood insurance via a 400-page manual that costs more than the flood would have. Stakes advantage." },
+      { t1:'tsa', t2:'dla', w:'tsa', r:"DLA stocks parts for Nixon-era weapons. TSA confiscates your water bottle at the gate and sells you a new one at the same terminal. TSA wins by monetizing its own absurdity." },
+      { t1:'opm', t2:'nrc', w:'opm', r:"NRC takes 15 years to license a reactor. OPM still processes federal retirement paperwork by hand in a literal limestone mine in Pennsylvania. Rock beats uranium." },
+      { t1:'dod', t2:'cg', w:'dod', r:"Coast Guard inspects vessels on a rotating schedule. DoD can schedule a budget line to fund a program that studies whether to have a program. Recursion wins." }
+    ],
+    manila: [
+      { t1:'cadmv', t2:'cabrb', w:'cadmv', r:"All-California opener. The CA DMV can prevent you from driving to the Cosmetology Board's exam. Upstream wins." },
+      { t1:'carb', t2:'nytax', w:'carb', r:"NY only taxes you. CARB tells you what vehicle you're allowed to be taxed in. California is running the same upstream play twice." },
+      { t1:'nydmv', t2:'marmv', w:'nydmv', r:"A tale of two DMVs. NY DMV rejects U.S. passports as insufficient ID. MA RMV only closes two hours early. Outright rejection power beats mere inconvenience." },
+      { t1:'ftb', t2:'cpuc', w:'ftb', r:"PUC has 10,000 active Decisions. Franchise Tax Board has 50 million current and former Californians on a perpetual chase list. Headcount wins." },
+      { t1:'coastal', t2:'ilsos', w:'coastal', r:"IL SOS mails your title to the wrong address. CA Coastal Commission can prevent there from being an address. Existential authority beats clerical error." },
+      { t1:'njmvc', t2:'fldbpr', w:'njmvc', r:"FL DBPR licenses 1.6M professionals. NJ MVC makes each of NJ's 9M residents endure a line. Per-capita suffering, NJ wins." },
+      { t1:'palcb', t2:'txdps', w:'palcb', r:"TX DPS has 4-hour lines but sells you the license at the end. PA LCB sells wine only if you're standing in a different store than the one selling the beer. Geographic fragmentation wins." },
+      { t1:'edd', t2:'nysla', w:'edd', r:"NY SLA takes 26 weeks to approve a bar. CA EDD paid $20B to prison inmates in 2020. Catastrophic negligence beats procedural slowness." }
+    ],
+    waiting: [
+      { t1:'nycdob', t2:'hoa', w:'nycdob', r:"The HOA requires approval for a mailbox. NYC DOB requires approval for the mailbox's permit's expediter's license. Metabureaucracy wins." },
+      { t1:'austin', t2:'honolulu', w:'honolulu', r:"Upset. Austin at least runs digital software that loses applications. Honolulu's permits travel on paper between actual physical buildings, and the losses are unrecoverable.", upset:true },
+      { t1:'wmata', t2:'seattle', w:'wmata', r:"WMATA is governed by 4 jurisdictions that disagree. Seattle is governed by 4 departments inside 1 city. Jurisdictional superiority wins." },
+      { t1:'cook', t2:'miami', w:'cook', r:"Miami-Dade can reject your Surfside recertification. Cook County Assessor will tax the building regardless. Tax beats permit." },
+      { t1:'tlc', t2:'philly', w:'tlc', r:"Philly L&I issued permits for a building that collapsed. NYC TLC issued 13,000 medallions that went from $1M to $0 while also regulating the platform that did it. Wealth destruction beats physical destruction." },
+      { t1:'ladwp', t2:'detroit', w:'ladwp', r:"Both utilities. LADWP sends you a letter telling you to call the portal that asks for the letter. Detroit just shuts your water off. LADWP wins on sheer loop density." },
+      { t1:'noswb', t2:'chicago', w:'noswb', r:"Chicago has ward-by-ward jurisdictional chaos. NO S&WB's drainage pumps run on a proprietary 25 Hz electrical system older than most Chicago wards. Antiquity wins." },
+      { t1:'sfdbi', t2:'boston', w:'sfdbi', r:"Boston's liquor licenses are capped. SF's permits are theoretically unlimited — but effectively capped by time. Infinity times zero equals SF wins." }
+    ]
+  },
+  r32: {
+    form1040: [
+      { t1:'irs', t2:'usps', w:'irs', r:"IRS audit notices are the single biggest source of USPS's certified-mail revenue. The IRS is USPS's best customer and its tax-collector landlord simultaneously." },
+      { t1:'cms', t2:'fda', w:'cms', r:"FDA approves the drug over 10 years. CMS decides whether to cover the drug over another 15. CMS wins by outlasting." },
+      { t1:'epa', t2:'va', w:'va', r:"EPA takes decades to approve one wind farm. VA takes decades to deny one claim, then another decade to re-approve on appeal, then another year to mail the check. Marathon advantage." },
+      { t1:'hud', t2:'ssa', w:'ssa', r:"HUD Section 8 affects 2 million households. SSA affects every working American — living, deceased, and occasionally both (SSA has sent 90,000+ benefit checks to people it had also simultaneously declared dead). Scope wins." }
+    ],
+    triplicate: [
+      { t1:'uscis', t2:'fbi', w:'uscis', r:"FBI FOIA backlog is 7 years. USCIS I-485 backlog is 'indefinite.' Indefinite always beats finite." },
+      { t1:'cbp', t2:'amtrak', w:'cbp', r:"Cinderella run ends. CBP inspects Amtrak trains at the border. Amtrak literally reports to CBP at the crossing. Chain of command." },
+      { t1:'fema', t2:'tsa', w:'tsa', r:"FEMA only activates during disasters. TSA activates every day at 450 airports. A reliable daily inconvenience beats an occasional catastrophic one." },
+      { t1:'opm', t2:'dod', w:'dod', r:"DoD has its own HR function that duplicates OPM's, which means OPM is, functionally, a subset of DoD's own paperwork universe. Department swallows the bureau." }
+    ],
+    manila: [
+      { t1:'cadmv', t2:'carb', w:'cadmv', r:"CARB regulates the emissions of cars the DMV makes possible. All-Sacramento battle, and the DMV is once again upstream." },
+      { t1:'ftb', t2:'nydmv', w:'ftb', r:"NY DMV only operates in New York. CA FTB has asserted jurisdiction over people who live in other states, countries, and in one documented case, on a yacht in international waters. Extraterritorial reach wins." },
+      { t1:'coastal', t2:'njmvc', w:'njmvc', r:"Coastal Commission only operates within the coastal zone. NJ MVC operates on every New Jerseyan, with no inland exemption. Geographic totality." },
+      { t1:'palcb', t2:'edd', w:'edd', r:"PA LCB is inefficient by design. EDD was efficient at paying the wrong people in 2020, then inefficient at paying the right ones. Dual-mode dysfunction." }
+    ],
+    waiting: [
+      { t1:'nycdob', t2:'honolulu', w:'nycdob', r:"Honolulu loses physical paper files. NYC DOB loses electronic files on a custom portal that nobody fully maintains. Worse systems with higher volume win." },
+      { t1:'wmata', t2:'cook', w:'cook', r:"WMATA spans 4 jurisdictions. Cook County Assessor is one of 3 appeal bodies for a property that already spans 2-3 other jurisdictions beneath it. Layered bureaucracy wins." },
+      { t1:'tlc', t2:'ladwp', w:'ladwp', r:"TLC takes your livelihood. LADWP takes your water. Essentials beat livelihoods, narrowly and wet-ly." },
+      { t1:'noswb', t2:'sfdbi', w:'sfdbi', r:"NO S&WB's infrastructure is broken. SF DBI's infrastructure is fine — the bureaucracy around it is what's broken, which is purer bureaucracy. Essence wins." }
+    ]
+  },
+  s16: {
+    form1040: [
+      { t1:'irs', t2:'cms', w:'irs', r:"CMS reimburses via codes. The IRS taxes the reimbursement, then audits the coding. Upstream tax authority eats its own." },
+      { t1:'va', t2:'ssa', w:'ssa', r:"VA's biggest administrative burden is proving a veteran's service. SSA's is proving existence — and the agency occasionally rules you dead while you're standing at the counter explaining that you are not. SSA's errors operate on a higher ontological plane." }
+    ],
+    triplicate: [
+      { t1:'uscis', t2:'cbp', w:'uscis', r:"USCIS can take 36 months to do what CBP can do in a 5-minute booth. But that 5-minute booth is downstream of USCIS's pipeline — CBP is USCIS's front door. Host wins." },
+      { t1:'tsa', t2:'dod', w:'dod', r:"TSA is operationally a DHS agency using screening techniques DoD invented during the Cold War. DoD is the parent bureaucracy TSA copied. Parent wins." }
+    ],
+    manila: [
+      { t1:'cadmv', t2:'ftb', w:'cadmv', r:"Franchise Tax Board can audit you. CA DMV can prevent you from leaving California to dispute the audit. Freedom of movement wins." },
+      { t1:'njmvc', t2:'edd', w:'edd', r:"NJ MVC has long lines. CA EDD has a call center with a sub-1% answer rate, which means the line is structurally infinite. Mathematical advantage." }
+    ],
+    waiting: [
+      { t1:'nycdob', t2:'cook', w:'nycdob', r:"Cook County takes 18-36 months for appeal. NYC DOB takes 8+ months for the initial permit, then another 8 for the amendment that inevitably follows. Recurrence beats duration." },
+      { t1:'ladwp', t2:'sfdbi', w:'sfdbi', r:"LADWP can fail to deliver water. SF DBI can prevent you from legally existing in your own house. Metaphysical stakes." }
+    ]
+  },
+  e8: {
+    form1040: [
+      { t1:'irs', t2:'ssa', w:'irs', r:"SSA sends you money. The IRS takes a cut, taxes that taxation, then sends a 1099-SSA to you describing the transaction. SSA is a tributary of the IRS's river. Water flows one direction." }
+    ],
+    triplicate: [
+      { t1:'uscis', t2:'dod', w:'uscis', r:"DoD has an $850B budget and approves contracts in 18 months. USCIS has a $5B budget and takes 24 months just to schedule the interview that precedes the approval. On a bureaucracy-per-dollar index, USCIS wins in a rout." }
+    ],
+    manila: [
+      { t1:'cadmv', t2:'edd', w:'cadmv', r:"Both are California. Both are legendary. But EDD is only invoked in crisis. The CA DMV is where Californians go willingly, repeatedly, by law, in full health. Voluntary recurrence is more insidious than episodic chaos." }
+    ],
+    waiting: [
+      { t1:'nycdob', t2:'sfdbi', w:'nycdob', r:"NYC DOB operates a six-unit review system that has produced permits dated 1998 still 'in active review.' But where SF just hasn't admitted its bureaucracy is a career, NYC DOB has formally created 'expediter' as a licensed profession. Self-awareness as a bureaucracy is peak bureaucracy." }
+    ]
+  },
+  f4: [
+    { t1:'irs', t2:'uscis', w:'irs', r:"The All-Federal Final. USCIS takes 24 months. The IRS can audit you for 3 years by default, 6 years for substantial omissions, and forever for fraud. USCIS's sense of time is operational. The IRS's is statutory. Statute beats queue." },
+    { t1:'cadmv', t2:'nycdob', w:'cadmv', r:"The Everyone-Else Final. NYC DOB stops your renovation. CA DMV stops your commute. Renovation is optional and occasional; commute is obligatory and weekly. Recurrence wins again." }
+  ],
+  championship: [
+    { t1:'irs', t2:'cadmv', w:'irs', r:"The CA DMV can make you come back every five years. The IRS can make you come back for seven years, retroactively, for a question about a job you held in 2019. The CA DMV deals with your license. The IRS deals with the income from the job you drove to on that license — and has opinions about whether your mileage counts as a fringe benefit. One bureaucracy can ruin your Tuesday. The other can ruin your retirement. Every other agency in this tournament is ultimately funded by the IRS through the federal budget or taxed by the IRS on its pension plan. Even the CA DMV pays federal employment taxes on its own employees to the IRS. The IRS is answerable to no one because no one wants to audit the auditor." }
+  ]
+};
+
+// Champion's path (for highlight mode)
+const CHAMPION_PATH = ['irs-r64-0','irs-r32-0','irs-s16-0','irs-e8-0','f4-0','championship-0'];
+
+// ============================================================
+// STATE
+// ============================================================
+let currentRound = 'seed'; // 'seed' | 'r64' | 'r32' | 's16' | 'e8' | 'f4' | 'championship' | 'done'
+const ROUND_ORDER = ['seed','r64','r32','s16','e8','f4','championship','done'];
+const ROUND_LABELS = {
+  seed: 'Round of 64 · Seedings',
+  r64: 'Round of 64 · Decided',
+  r32: 'Round of 32 · Decided',
+  s16: 'Sweet 16 · Decided',
+  e8: 'Elite 8 · Decided',
+  f4: 'Final Four · Decided',
+  championship: 'Championship · Decided',
+  done: 'Tournament Complete'
+};
+const ROUND_SHORT = { seed:'R64', r64:'R64', r32:'R32', s16:'S16', e8:'E8', f4:'F4', championship:'🏆', done:'🏆' };
+
+// ============================================================
+// RENDERING
+// ============================================================
+function makeTeamRow(teamId, isWinner, isPending) {
+  if (isPending || !teamId) {
+    return `<div class="team-row pending"><span class="seed">—</span><span class="team-name">TBD</span></div>`;
+  }
+  const team = TEAMS[teamId];
+  const cls = isWinner === null ? '' : (isWinner ? 'winner' : 'loser');
+  return `
+    <div class="team-row ${cls}" data-team="${teamId}">
+      <span class="seed">${team.seed}</span>
+      <div class="team-name">
+        <span class="short">${team.short}</span>
+        <span class="long">${team.name}</span>
+      </div>
+    </div>`;
+}
+
+function makeMatchupCard(matchup, roundKey, region, idx, showWinner) {
+  const id = `${region || roundKey}-${roundKey}-${idx}`;
+  const winnerId = matchup.w;
+  const isUpset = matchup.upset;
+  let cls = 'matchup';
+  if (isUpset && showWinner) cls += ' upset-alert';
+  let content = '';
+  if (showWinner) {
+    const t1Winner = matchup.t1 === winnerId;
+    content = makeTeamRow(matchup.t1, t1Winner, false) + makeTeamRow(matchup.t2, !t1Winner, false);
+  } else {
+    content = makeTeamRow(matchup.t1, null, !matchup.t1) + makeTeamRow(matchup.t2, null, !matchup.t2);
+  }
+  const badge = (isUpset && showWinner) ? `<span class="upset-badge">Upset</span>` : '';
+  return `<div class="${cls}" data-matchup-id="${id}" data-round="${roundKey}" data-region="${region || ''}" data-idx="${idx}">${badge}${content}</div>`;
+}
+
+function renderBracket() {
+  const shownRounds = shownRoundSet();
+
+  // Render region rounds
+  ['form1040','triplicate','manila','waiting'].forEach(region => {
+    const container = document.querySelector(`.region-rounds[data-region="${region}"]`);
+    if (!container) return;
+    container.innerHTML = '';
+
+    ['r64','r32','s16','e8'].forEach(roundKey => {
+      const col = document.createElement('div');
+      col.className = 'round-col';
+      col.dataset.round = roundKey;
+
+      const matchupsInRound = BRACKET[roundKey][region] || [];
+      matchupsInRound.forEach((m, i) => {
+        const show = shownRounds.has(roundKey);
+        col.innerHTML += makeMatchupCard(m, roundKey, region, i, show);
+      });
+
+      container.appendChild(col);
+    });
+  });
+
+  // Render Final Four (center)
+  const f4Matches = BRACKET.f4;
+  const sf1 = document.getElementById('semifinal-1');
+  const sf2 = document.getElementById('semifinal-2');
+  sf1.innerHTML = makeMatchupCard(f4Matches[0], 'f4', '', 0, shownRounds.has('f4'));
+  sf2.innerHTML = makeMatchupCard(f4Matches[1], 'f4', '', 1, shownRounds.has('f4'));
+
+  // Render Championship
+  const champMatch = BRACKET.championship[0];
+  const champContainer = document.getElementById('championship');
+  const showChamp = shownRounds.has('championship');
+  champContainer.innerHTML = `
+    <div style="text-align:center; font-family:'Oswald',sans-serif; letter-spacing:0.2em; font-size:11px; color:var(--accent); margin-bottom:10px;">CHAMPIONSHIP</div>
+    ${makeMatchupCard(champMatch, 'championship', '', 0, showChamp)}
+  `;
+  if (showChamp) champContainer.classList.add('revealed');
+  else champContainer.classList.remove('revealed');
+
+  // Champion trophy
+  const trophy = document.getElementById('champion-trophy');
+  if (shownRounds.has('championship')) {
+    trophy.classList.add('revealed');
+    document.getElementById('champion-name').textContent = TEAMS[champMatch.w].short;
+  } else {
+    trophy.classList.remove('revealed');
+  }
+
+  updateStats();
+  attachEventListeners();
+}
+
+function shownRoundSet() {
+  const idx = ROUND_ORDER.indexOf(currentRound);
+  const set = new Set();
+  for (let i = 1; i <= idx; i++) {
+    if (ROUND_ORDER[i] !== 'done') set.add(ROUND_ORDER[i]);
+  }
+  if (currentRound === 'done') {
+    ['r64','r32','s16','e8','f4','championship'].forEach(r => set.add(r));
+  }
+  return set;
+}
+
+function updateStats() {
+  const shown = shownRoundSet();
+  let games = 0, upsets = 0;
+  ['r64','r32','s16','e8'].forEach(r => {
+    if (!shown.has(r)) return;
+    ['form1040','triplicate','manila','waiting'].forEach(region => {
+      const ms = BRACKET[r][region] || [];
+      games += ms.length;
+      upsets += ms.filter(m => m.upset).length;
+    });
+  });
+  if (shown.has('f4')) games += 2;
+  if (shown.has('championship')) games += 1;
+
+  document.getElementById('stat-games').textContent = games;
+  document.getElementById('stat-upsets').textContent = upsets;
+  document.getElementById('stat-round').textContent = ROUND_SHORT[currentRound];
+  document.getElementById('round-label').textContent = ROUND_LABELS[currentRound];
+}
+
+// ============================================================
+// INTERACTIONS
+// ============================================================
+function attachEventListeners() {
+  // Team click -> scouting report (with matchup context for the game they're in)
+  document.querySelectorAll('.team-row[data-team]').forEach(el => {
+    el.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const matchupEl = el.closest('.matchup[data-matchup-id]');
+      const context = matchupEl ? {
+        round: matchupEl.dataset.round,
+        region: matchupEl.dataset.region,
+        idx: parseInt(matchupEl.dataset.idx)
+      } : null;
+      showTeamDetail(el.dataset.team, context);
+    });
+  });
+  // Matchup click -> matchup detail
+  document.querySelectorAll('.matchup[data-matchup-id]').forEach(el => {
+    el.addEventListener('click', (e) => {
+      const target = e.target;
+      if (target.closest('.team-row[data-team]')) return;
+      showMatchupDetail(el.dataset.round, el.dataset.region, parseInt(el.dataset.idx));
+    });
+  });
+}
+
+function showTeamDetail(teamId, context) {
+  const team = TEAMS[teamId];
+  if (!team) return;
+  const divColor = {
+    form1040: 'var(--div-form1040)',
+    triplicate: 'var(--div-triplicate)',
+    manila: 'var(--div-manila)',
+    waiting: 'var(--div-waiting)'
+  }[team.div];
+  const divName = {
+    form1040: 'Form 1040 Division',
+    triplicate: 'Triplicate Division',
+    manila: 'Manila Folder Division',
+    waiting: 'Waiting Room Division'
+  }[team.div];
+
+  // Build the game-specific section if a matchup context was provided
+  let gameSection = '';
+  if (context && context.round) {
+    let match;
+    if (context.round === 'f4') match = BRACKET.f4[context.idx];
+    else if (context.round === 'championship') match = BRACKET.championship[context.idx];
+    else if (BRACKET[context.round] && BRACKET[context.round][context.region]) {
+      match = BRACKET[context.round][context.region][context.idx];
+    }
+    if (match) {
+      const opponentId = match.t1 === teamId ? match.t2 : match.t1;
+      const opponent = TEAMS[opponentId];
+      const didWin = match.w === teamId;
+      const shown = shownRoundSet();
+      const isRevealed = shown.has(context.round);
+      const roundNames = {
+        r64: 'Round of 64',
+        r32: 'Round of 32',
+        s16: 'Sweet 16',
+        e8: 'Elite 8',
+        f4: 'Final Four',
+        championship: 'Championship'
+      };
+      const roundLabel = roundNames[context.round];
+      if (isRevealed && opponent) {
+        const isUpsetGame = match.upset;
+        const accentColor = didWin ? 'var(--accent)' : 'var(--upset)';
+        const bgGradient = didWin
+          ? 'linear-gradient(135deg, rgba(251, 191, 36, 0.10) 0%, rgba(251, 191, 36, 0.02) 100%)'
+          : 'linear-gradient(135deg, rgba(239, 68, 68, 0.10) 0%, rgba(239, 68, 68, 0.02) 100%)';
+        const borderColor = didWin ? 'var(--accent-dim)' : 'rgba(239, 68, 68, 0.4)';
+        const resultLabel = didWin ? 'Advanced' : 'Eliminated';
+        const resultIcon = didWin ? '▲' : '▼';
+        const verbLabel = didWin ? 'def.' : 'lost to';
+        gameSection = `
+          <div class="game-context-card" style="background: ${bgGradient}; border: 1px solid ${borderColor}; border-radius: 10px; padding: 16px; margin-bottom: 22px;">
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px;">
+              <div style="font-family: 'Oswald', sans-serif; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-2);">${roundLabel}</div>
+              <div style="display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: ${accentColor};">
+                <span style="font-size: 13px;">${resultIcon}</span>${resultLabel}${isUpsetGame ? ' · Upset' : ''}
+              </div>
+            </div>
+            <div style="font-size: 16px; font-weight: 600; color: var(--text-0); line-height: 1.3; margin-bottom: 10px;">
+              ${team.short} <span style="color: var(--text-2); font-weight: 400; font-size: 14px;">${verbLabel}</span> ${opponent.short} <span style="color: var(--text-3); font-weight: 400; font-size: 13px;">(#${opponent.seed})</span>
+            </div>
+            <div style="font-size: 13px; line-height: 1.6; color: var(--text-1); padding-top: 10px; border-top: 1px solid var(--border);">${match.r}</div>
+          </div>
+        `;
+      } else if (opponent) {
+        gameSection = `
+          <div class="game-context-card" style="background: var(--bg-2); border: 1px solid var(--border); border-radius: 10px; padding: 14px; margin-bottom: 22px;">
+            <div style="font-family: 'Oswald', sans-serif; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-2); margin-bottom: 6px;">${roundLabel}</div>
+            <div style="font-size: 14px; color: var(--text-1);">${team.short} <span style="color: var(--text-3); font-weight: 400;">vs.</span> ${opponent.short} <span style="color: var(--text-3); font-size: 12px;">(#${opponent.seed})</span></div>
+            <div style="font-size: 12px; color: var(--text-3); font-style: italic; margin-top: 8px;">Result not yet revealed — play the tournament to see who advances.</div>
+          </div>
+        `;
+      }
+    }
+  }
+
+  document.getElementById('detail-title').textContent = 'Scouting Report';
+  document.getElementById('detail-content').innerHTML = `
+    <div style="margin-bottom: 22px;">
+      <div style="display: inline-block; padding: 4px 10px; background: ${divColor}; color: white; font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; border-radius: 10px; margin-bottom: 10px;">${divName} · #${team.seed} Seed</div>
+      <h2 style="font-family:'Oswald',sans-serif; font-size:28px; font-weight:700; line-height:1.1; color: var(--text-0); margin-bottom: 4px;">${team.short}</h2>
+      <div style="font-size: 14px; color: var(--text-2); font-weight: 500;">${team.name}</div>
+    </div>
+    ${gameSection}
+    <div class="detail-section">
+      <h3>Signature Play</h3>
+      <p>${team.play}</p>
+    </div>
+    <div class="detail-section">
+      <h3>The Tell</h3>
+      <p>${team.tell}</p>
+    </div>
+  `;
+  document.getElementById('detail-panel').classList.add('open');
+}
+
+function showMatchupDetail(roundKey, region, idx) {
+  let match;
+  if (roundKey === 'f4') match = BRACKET.f4[idx];
+  else if (roundKey === 'championship') match = BRACKET.championship[idx];
+  else match = BRACKET[roundKey][region][idx];
+  if (!match) return;
+
+  const shown = shownRoundSet();
+  const isRevealed = shown.has(roundKey);
+
+  const t1 = TEAMS[match.t1];
+  const t2 = TEAMS[match.t2];
+  const winnerId = match.w;
+
+  const roundNames = {
+    r64: 'Round of 64',
+    r32: 'Round of 32',
+    s16: 'Sweet 16',
+    e8: 'Elite 8',
+    f4: 'Final Four',
+    championship: 'Championship'
+  };
+
+  document.getElementById('detail-title').textContent = roundNames[roundKey];
+
+  if (!isRevealed) {
+    document.getElementById('detail-content').innerHTML = `
+      <div class="matchup-detail-teams">
+        <div class="matchup-detail-team">
+          <span class="seed">#${t1.seed}</span>
+          <div class="name">${t1.short}</div>
+        </div>
+        <div class="vs-divider">VS</div>
+        <div class="matchup-detail-team">
+          <span class="seed">#${t2.seed}</span>
+          <div class="name">${t2.short}</div>
+        </div>
+      </div>
+      <div class="reason-box" style="font-style: italic; color: var(--text-2);">Result hidden. Play the tournament or reveal all results to see the reasoning.</div>
+    `;
+  } else {
+    document.getElementById('detail-content').innerHTML = `
+      <div class="matchup-detail-teams">
+        <div class="matchup-detail-team ${match.t1 === winnerId ? 'winner' : ''}">
+          <span class="seed">#${t1.seed}</span>
+          <div class="name">${t1.short}</div>
+        </div>
+        <div class="vs-divider">VS</div>
+        <div class="matchup-detail-team ${match.t2 === winnerId ? 'winner' : ''}">
+          <span class="seed">#${t2.seed}</span>
+          <div class="name">${t2.short}</div>
+        </div>
+      </div>
+      ${match.upset ? `<div style="text-align:center; margin-bottom:14px;"><span class="upset-badge" style="position:static; display:inline-block;">Upset Alert</span></div>` : ''}
+      <div class="reason-box">${match.r}</div>
+      <div class="detail-section" style="margin-top: 22px;">
+        <h3>Full Matchup</h3>
+        <div style="background: var(--bg-2); padding: 12px; border-radius: 8px; border: 1px solid var(--border);">
+          <div style="font-size: 12px; color: var(--text-2); margin-bottom: 4px;">#${t1.seed} ${t1.name}</div>
+          <div style="font-size: 12px; color: var(--text-2); margin-bottom: 8px;">vs</div>
+          <div style="font-size: 12px; color: var(--text-2);">#${t2.seed} ${t2.name}</div>
+        </div>
+      </div>
+    `;
+  }
+  document.getElementById('detail-panel').classList.add('open');
+}
+
+// ============================================================
+// CONTROLS
+// ============================================================
+function advanceRound() {
+  const idx = ROUND_ORDER.indexOf(currentRound);
+  if (idx < ROUND_ORDER.length - 1) {
+    currentRound = ROUND_ORDER[idx + 1];
+  }
+  renderBracket();
+
+  // Pulse animation on new winners
+  if (currentRound !== 'seed' && currentRound !== 'done') {
+    document.querySelectorAll(`.matchup[data-round="${currentRound}"]`).forEach(el => {
+      el.classList.add('just-revealed');
+      setTimeout(() => el.classList.remove('just-revealed'), 600);
+    });
+  }
+
+  if (currentRound === 'championship') {
+    setTimeout(triggerChampionMoment, 700);
+  }
+}
+
+async function playTournament() {
+  const btn = document.getElementById('play-btn');
+  btn.disabled = true;
+  btn.textContent = '▶ Playing...';
+  // Reset first
+  currentRound = 'seed';
+  renderBracket();
+  await sleep(400);
+  // Advance through each round with a pause
+  const rounds = ['r64','r32','s16','e8','f4','championship'];
+  for (const _ of rounds) {
+    advanceRound();
+    await sleep(1400);
+  }
+  btn.disabled = false;
+  btn.textContent = '▶ Replay Tournament';
+}
+
+function revealAll() {
+  currentRound = 'championship';
+  renderBracket();
+  setTimeout(triggerChampionMoment, 300);
+}
+
+function resetBracket() {
+  currentRound = 'seed';
+  clearPath();
+  renderBracket();
+  document.getElementById('play-btn').textContent = '▶ Play Tournament';
+}
+
+function highlightChampionPath() {
+  // Make sure tournament is revealed
+  if (currentRound !== 'championship' && currentRound !== 'done') {
+    revealAll();
+  }
+  clearPath();
+  // Highlight IRS's journey
+  const path = [
+    { round: 'r64', region: 'form1040', idx: 0 },
+    { round: 'r32', region: 'form1040', idx: 0 },
+    { round: 's16', region: 'form1040', idx: 0 },
+    { round: 'e8',  region: 'form1040', idx: 0 },
+    { round: 'f4',  region: '',          idx: 0 },
+    { round: 'championship', region: '', idx: 0 }
+  ];
+  path.forEach(p => {
+    const sel = `.matchup[data-round="${p.round}"][data-region="${p.region}"][data-idx="${p.idx}"]`;
+    const el = document.querySelector(sel);
+    if (el) el.classList.add('path');
+  });
+}
+
+function clearPath() {
+  document.querySelectorAll('.matchup.path').forEach(el => el.classList.remove('path'));
+}
+
+function triggerChampionMoment() {
+  const champMatch = BRACKET.championship[0];
+  const winner = TEAMS[champMatch.w];
+  document.getElementById('overlay-winner-short').textContent = winner.short;
+  document.getElementById('overlay-winner-full').textContent = winner.name;
+  const overlay = document.getElementById('champion-overlay');
+  overlay.classList.add('active');
+  launchConfetti();
+}
+
+function launchConfetti() {
+  const colors = ['#fbbf24','#f59e0b','#ffffff','#3b82f6','#a855f7','#10b981','#f97316'];
+  for (let i = 0; i < 80; i++) {
+    const c = document.createElement('div');
+    c.className = 'confetti';
+    c.style.left = Math.random() * 100 + 'vw';
+    c.style.background = colors[Math.floor(Math.random() * colors.length)];
+    c.style.animationDuration = (2 + Math.random() * 2) + 's';
+    c.style.animationDelay = Math.random() * 0.6 + 's';
+    c.style.transform = `rotate(${Math.random() * 360}deg)`;
+    document.body.appendChild(c);
+    setTimeout(() => c.remove(), 5000);
+  }
+}
+
+function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
+
+// ============================================================
+// ZOOM
+// ============================================================
+let zoomLevel = 1.0;
+const ZOOM_MIN = 0.3;
+const ZOOM_MAX = 1.6;
+const ZOOM_STEP = 0.1;
+// CSS zoom is supported in Chrome/Safari/Edge/Firefox 126+. It actually
+// affects layout (unlike transform:scale), so scroll containers size correctly.
+// We detect support at runtime and fall back to transform where needed.
+const SUPPORTS_ZOOM = (() => {
+  const el = document.createElement('div');
+  el.style.zoom = '0.5';
+  return el.style.zoom === '0.5';
+})();
+
+function applyZoom() {
+  const wrapper = document.getElementById('bracket-wrapper');
+  if (SUPPORTS_ZOOM) {
+    wrapper.style.zoom = zoomLevel;
+    wrapper.style.transform = '';
+    wrapper.style.width = '';
+    wrapper.style.height = '';
+    document.getElementById('bracket-outer').style.height = '';
+  } else {
+    // Transform fallback — size the outer so the scrollable area matches the scaled bracket
+    wrapper.style.zoom = '';
+    wrapper.style.transform = `scale(${zoomLevel})`;
+    wrapper.style.transformOrigin = 'top left';
+    // Measure natural dimensions by temporarily resetting sizing
+    wrapper.style.width = '';
+    wrapper.style.height = '';
+    const natW = wrapper.scrollWidth;
+    const natH = wrapper.scrollHeight;
+    wrapper.style.width = natW + 'px';
+    wrapper.style.height = natH + 'px';
+    const outer = document.getElementById('bracket-outer');
+    outer.style.height = (natH * zoomLevel) + 'px';
+  }
+  document.getElementById('zoom-display').textContent = Math.round(zoomLevel * 100) + '%';
+  checkScrollHint();
+}
+
+function setZoom(z) {
+  const clamped = Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, Math.round(z * 100) / 100));
+  if (clamped === zoomLevel) return;
+  zoomLevel = clamped;
+  applyZoom();
+}
+
+function fitToScreen() {
+  const wrapper = document.getElementById('bracket-wrapper');
+  const outer = document.getElementById('bracket-outer');
+  // Measure natural width by resetting
+  const prevZoom = wrapper.style.zoom;
+  const prevTransform = wrapper.style.transform;
+  wrapper.style.zoom = '';
+  wrapper.style.transform = '';
+  wrapper.style.width = '';
+  wrapper.style.height = '';
+  const naturalW = wrapper.scrollWidth;
+  // restore
+  wrapper.style.zoom = prevZoom;
+  wrapper.style.transform = prevTransform;
+  const availableW = outer.clientWidth - 8;
+  const fitZoom = availableW / naturalW;
+  setZoom(fitZoom);
+}
+
+document.getElementById('zoom-in').addEventListener('click', () => setZoom(zoomLevel + ZOOM_STEP));
+document.getElementById('zoom-out').addEventListener('click', () => setZoom(zoomLevel - ZOOM_STEP));
+document.getElementById('zoom-fit').addEventListener('click', fitToScreen);
+
+// Ctrl/Cmd + scroll wheel zoom
+document.getElementById('bracket-outer').addEventListener('wheel', (e) => {
+  if (e.ctrlKey || e.metaKey) {
+    e.preventDefault();
+    const delta = e.deltaY > 0 ? -ZOOM_STEP : ZOOM_STEP;
+    setZoom(zoomLevel + delta);
+  }
+}, { passive: false });
+
+// ============================================================
+// INIT
+// ============================================================
+document.getElementById('play-btn').addEventListener('click', playTournament);
+document.getElementById('reveal-all-btn').addEventListener('click', revealAll);
+document.getElementById('reset-btn').addEventListener('click', resetBracket);
+document.getElementById('champion-path-btn').addEventListener('click', highlightChampionPath);
+document.getElementById('close-detail').addEventListener('click', () => document.getElementById('detail-panel').classList.remove('open'));
+document.getElementById('close-overlay-btn').addEventListener('click', () => document.getElementById('champion-overlay').classList.remove('active'));
+document.getElementById('champion-overlay').addEventListener('click', (e) => {
+  if (e.target.id === 'champion-overlay') {
+    document.getElementById('champion-overlay').classList.remove('active');
+  }
+});
+// Keyboard shortcuts
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    document.getElementById('detail-panel').classList.remove('open');
+    document.getElementById('champion-overlay').classList.remove('active');
+  }
+  if ((e.ctrlKey || e.metaKey) && (e.key === '=' || e.key === '+')) {
+    e.preventDefault();
+    setZoom(zoomLevel + ZOOM_STEP);
+  }
+  if ((e.ctrlKey || e.metaKey) && e.key === '-') {
+    e.preventDefault();
+    setZoom(zoomLevel - ZOOM_STEP);
+  }
+  if ((e.ctrlKey || e.metaKey) && e.key === '0') {
+    e.preventDefault();
+    setZoom(1.0);
+  }
+});
+
+// Show scroll hint if narrow
+function checkScrollHint() {
+  const hint = document.getElementById('scroll-hint');
+  const outer = document.getElementById('bracket-outer');
+  const overflowing = outer.scrollWidth > outer.clientWidth + 2;
+  if (overflowing) hint.classList.add('visible');
+  else hint.classList.remove('visible');
+}
+window.addEventListener('resize', () => { applyZoom(); });
+
+renderBracket();
+// Apply initial zoom sizing after render
+setTimeout(() => { applyZoom(); }, 50);
+</script>
+
+</body>
+</html>
